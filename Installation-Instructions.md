@@ -9,4 +9,4 @@
 Click next if you've already installed everything and your ready to load it up!
 If you chose to use the installation the harder way, [click here](#)
 
-               [NEXT](https://github.com/Mtechnik/Project_Molevia/wiki/Setup-&-Commands)
+[NEXT](https://github.com/Mtechnik/Project_Molevia/wiki/Setup-&-Commands)
