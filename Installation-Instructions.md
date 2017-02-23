@@ -7,6 +7,6 @@
 7. When installing for the first time, make sure you select "**Load out of date Addons**".
 
 Click next if you've already installed everything and your ready to load it up!
-If you chose to use the installation the harder way, [click here](#)
+If you chose to use the installation the harder way, [click here](https://github.com/Mtechnik/Project_Molevia/wiki/Project-Molevia.ccip-via-Curse-Client)
 
 [NEXT](https://github.com/Mtechnik/Project_Molevia/wiki/Setup-&-Commands)
