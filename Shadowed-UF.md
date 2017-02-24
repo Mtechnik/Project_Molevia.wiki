@@ -1,6 +1,11 @@
 Shadowed Unit Frames are really awesome if you know how to work its magical frame setups. To pull up the addon in-game so you can get started, be sure to type in chat:
 **`/suf`**
 
+Next to be sure to goto profiles and select **Conflagra**, this is my Main btw. Most of my UI was built entirely from this profile.
+
+***
+
+
 If you like mine, thats what you do, except what you dont see in the pic is my special frame setup, if you just want to customize it your own way, skip this part and just remember the **`/suf`** for the options. However if you add this code:
 
 **`General > Layout Manager > Import`**
